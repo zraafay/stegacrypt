@@ -4,6 +4,8 @@
 
 No build step, no dependencies, no server. Just open `index.html`.
 
+**Live demo:** https://zraafay.github.io/stegacrypt/
+
 ## Features
 
 - **Encode & decode** — hide a UTF-8 message inside an image, then extract it from the resulting PNG.
@@ -61,3 +63,7 @@ Plain HTML, CSS, and vanilla JavaScript. No frameworks, no bundler, no npm insta
 ## Disclaimer
 
 StegaCrypt is for education, CTF challenges, and watermarking experiments. Steganography hides *that* a message exists — it is **not encryption**. Do not rely on it alone to protect sensitive data; encrypt your message first if confidentiality matters.
+
+## License
+
+[MIT](LICENSE) © 2026 Raafay Zeeshan
